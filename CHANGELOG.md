@@ -1,5 +1,10 @@
 # Change log
 
+## Public repository and submission links
+
+- Added the repository URL to the poster, paper, report and defense presentation. Verified the clickable link in all four exported PDFs and confirmed their page counts.
+- Updated the PowerPoint in the repository. Kept the named academic files, third-party reference PDFs and raw recordings in local storage.
+
 ## College demonstration media
 
 - Added 26 standalone captures for the Mission Control, recorded replay, signal evidence and command-uplink views. The gallery links the captures and both existing demo videos.
