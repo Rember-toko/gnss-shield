@@ -1,0 +1,260 @@
+{
+  "session": "UrbanNav-HK-Medium-Urban-1",
+  "provenance": "recorded",
+  "classification": "nominal urban hard-negative; no confirmed spoofing labels",
+  "acquisition_bytes": 132403880,
+  "acquisition_cap_bytes": 500000000,
+  "truth": {
+    "epochs": 787,
+    "gps_utc_mapping_max_error_s": 0.0,
+    "quality_counts": {
+      "2": 590,
+      "3": 125,
+      "1": 56,
+      "4": 16
+    },
+    "quality_interpretation": "vendor Q code retained; no per-epoch accuracy bound inferred"
+  },
+  "imu": {
+    "samples": 314194,
+    "utc_start_s": 1621218775.5486348,
+    "utc_end_s": 1621219561.021895,
+    "rate_hz_median_interval": 400.3344468836499,
+    "rate_hz_full_duration": 400.0047053597915,
+    "max_gap_s": 0.010217905044555664,
+    "gaps_over_10ms": 1,
+    "bag_minus_header_time_s_quantiles": [
+      0.000141206,
+      0.0003043775,
+      0.0008096380499999995,
+      0.007157399
+    ],
+    "native_frame": "IMU body x right, y forward, z up per dataset extrinsic document",
+    "gravity": "specific force retains gravity; not fed to gravity-removed planar filter",
+    "orientation": "xyzw normalized; global-frame/vendor convention still requires verification before fusion"
+  },
+  "common_imu_truth_utc_s": [
+    1621218775.5486348,
+    1621219561.0
+  ],
+  "receivers": {
+    "ublox.m8t.GC": {
+      "valid_fix_epochs": 739,
+      "matched_reference_epochs": 738,
+      "unmatched_epochs": 1,
+      "matched_fraction_of_reference": 0.9377382465057179,
+      "utc_start_s": 1621218775.0,
+      "utc_end_s": 1621219562.0,
+      "max_fix_gap_s": 7.0,
+      "max_reference_offset_s": 0.0,
+      "horizontal_rmse_m": 127.10137983682809,
+      "horizontal_p95_m": 298.7100193866933,
+      "horizontal_max_m": 467.3407861831123,
+      "position_3d_rmse_m": 148.43420052927564,
+      "parser": {
+        "lines": 12399,
+        "checksum_or_parse_failures": 0,
+        "invalid_fixes": 37,
+        "missing_date": 0,
+        "missing_height": 0,
+        "duplicate_epochs": 0
+      },
+      "known_issue": "not the documented standalone F9P receiver",
+      "epochs_within_imu_truth_overlap": 737,
+      "max_nearest_imu_offset_within_overlap_s": 0.0019450187683105469
+    },
+    "ublox.f9p.splitter": {
+      "valid_fix_epochs": 778,
+      "matched_reference_epochs": 777,
+      "unmatched_epochs": 1,
+      "matched_fraction_of_reference": 0.9872935196950444,
+      "utc_start_s": 1621218775.0,
+      "utc_end_s": 1621219562.0,
+      "max_fix_gap_s": 2.0,
+      "max_reference_offset_s": 0.0,
+      "horizontal_rmse_m": 3.64408559839889,
+      "horizontal_p95_m": 5.874598183935348,
+      "horizontal_max_m": 7.406005100254378,
+      "position_3d_rmse_m": 10.178280232169039,
+      "parser": {
+        "lines": 24579,
+        "checksum_or_parse_failures": 0,
+        "invalid_fixes": 0,
+        "missing_date": 0,
+        "missing_height": 0,
+        "duplicate_epochs": 0
+      },
+      "known_issue": "not the documented standalone F9P receiver",
+      "epochs_within_imu_truth_overlap": 776,
+      "max_nearest_imu_offset_within_overlap_s": 0.0019450187683105469
+    },
+    "ublox.f9p": {
+      "valid_fix_epochs": 658,
+      "matched_reference_epochs": 657,
+      "unmatched_epochs": 1,
+      "matched_fraction_of_reference": 0.8348157560355781,
+      "utc_start_s": 1621218775.0,
+      "utc_end_s": 1621219562.0,
+      "max_fix_gap_s": 131.0,
+      "max_reference_offset_s": 0.0,
+      "horizontal_rmse_m": 2.8915181580033704,
+      "horizontal_p95_m": 5.030673914394966,
+      "horizontal_max_m": 6.183274077878432,
+      "position_3d_rmse_m": 6.445165754918017,
+      "parser": {
+        "lines": 31931,
+        "checksum_or_parse_failures": 0,
+        "invalid_fixes": 0,
+        "missing_date": 0,
+        "missing_height": 0,
+        "duplicate_epochs": 0
+      },
+      "known_issue": "F9P blackout documented in upstream issue 11; no missing fixes imputed",
+      "epochs_within_imu_truth_overlap": 656,
+      "max_nearest_imu_offset_within_overlap_s": 0.0019450187683105469
+    }
+  },
+  "rinex": {
+    "ublox.m8t.GC": {
+      "version": "3.03",
+      "original_time_scale": "GPS",
+      "gps_minus_utc_s": 18,
+      "epochs": 782,
+      "utc_start_s": 1621218775.0,
+      "utc_end_s": 1621219561.001,
+      "min_epoch_satellite_count": 3,
+      "max_epoch_satellite_count": 22,
+      "max_epoch_gap_s": 2.0,
+      "note": "epoch/header audit only; no raw-pseudorange WLS without broadcast ephemerides"
+    },
+    "ublox.f9p.splitter": {
+      "version": "3.03",
+      "original_time_scale": "GPS",
+      "gps_minus_utc_s": 18,
+      "epochs": 786,
+      "utc_start_s": 1621218775.006,
+      "utc_end_s": 1621219560.006,
+      "min_epoch_satellite_count": 21,
+      "max_epoch_satellite_count": 34,
+      "max_epoch_gap_s": 1.0,
+      "note": "epoch/header audit only; no raw-pseudorange WLS without broadcast ephemerides"
+    },
+    "ublox.f9p": {
+      "version": "3.03",
+      "original_time_scale": "GPS",
+      "gps_minus_utc_s": 18,
+      "epochs": 657,
+      "utc_start_s": 1621218775.005,
+      "utc_end_s": 1621219561.005,
+      "min_epoch_satellite_count": 19,
+      "max_epoch_satellite_count": 34,
+      "max_epoch_gap_s": 131.0,
+      "note": "epoch/header audit only; no raw-pseudorange WLS without broadcast ephemerides"
+    }
+  },
+  "protection_evaluation": "not performed: this gate validates acquisition, fields, time alignment and raw receiver errors",
+  "raw_wls": "unavailable: GNSS archive has observations and NMEA, no broadcast ephemerides",
+  "reference_point": "raw antenna vs SPAN reference; lever-arm correction not applied; do not interpret sub-metre differences as algorithm gains",
+  "archive_inventory": [
+    {
+      "name": "/",
+      "uncompressed_bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.f9p.obs",
+      "uncompressed_bytes": 2569327,
+      "compressed_bytes": 2569327
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.xiaomi.mi8.obs",
+      "uncompressed_bytes": 756495,
+      "compressed_bytes": 756495
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.f9p.nmea",
+      "uncompressed_bytes": 2217040,
+      "compressed_bytes": 2217040
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.xiaomi.mi8.nmea",
+      "uncompressed_bytes": 918066,
+      "compressed_bytes": 918066
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.m8t.GR.obs",
+      "uncompressed_bytes": 487105,
+      "compressed_bytes": 487105
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.m8t.GC.obs",
+      "uncompressed_bytes": 670217,
+      "compressed_bytes": 670217
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.google.pixel4.obs",
+      "uncompressed_bytes": 1318197,
+      "compressed_bytes": 1318197
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.m8t.GR.nmea",
+      "uncompressed_bytes": 535530,
+      "compressed_bytes": 535530
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.m8t.GEJ.obs",
+      "uncompressed_bytes": 689301,
+      "compressed_bytes": 689301
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.m8t.GC.nmea",
+      "uncompressed_bytes": 992142,
+      "compressed_bytes": 992142
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.samsung.note8.obs",
+      "uncompressed_bytes": 628990,
+      "compressed_bytes": 628990
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.huawei.p40pro.obs",
+      "uncompressed_bytes": 640943,
+      "compressed_bytes": 640943
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.google.pixel4.nmea",
+      "uncompressed_bytes": 1539698,
+      "compressed_bytes": 1539698
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.m8t.GEJ.nmea",
+      "uncompressed_bytes": 313418,
+      "compressed_bytes": 313418
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.samsung.note8.nmea",
+      "uncompressed_bytes": 1116663,
+      "compressed_bytes": 1116663
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.huawei.p40pro.nmea",
+      "uncompressed_bytes": 2031374,
+      "compressed_bytes": 2031374
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.novatel.flexpak6.obs",
+      "uncompressed_bytes": 548442,
+      "compressed_bytes": 548442
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.f9p.splitter.obs",
+      "uncompressed_bytes": 3156481,
+      "compressed_bytes": 3156481
+    },
+    {
+      "name": "UrbanNav-HK-Medium-Urban-1.ublox.f9p.splitter.nmea",
+      "uncompressed_bytes": 1393428,
+      "compressed_bytes": 1393428
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "gnss-integrity",
+    "url": "https://github.com/X3I-Inc/gnss-integrity.git",
+    "commit": "14dde2c687d869b69020cc4ba5f99ded2bdeefe6",
+    "license": "MIT",
+    "local_modifications": ""
+  },
+  {
+    "name": "nemesis-gnss-sim",
+    "url": "https://github.com/kavishka-dot/nemesis-gnss-sim.git",
+    "commit": "b1f80eb64f41d9179a3e01c7a80a1d5d8901a08a",
+    "license": "MIT",
+    "local_modifications": ""
+  }
+]

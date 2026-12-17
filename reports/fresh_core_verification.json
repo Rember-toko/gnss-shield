@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "python_executable": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\artifacts\\fresh-core\\Scripts\\python.exe",
+  "checks": [
+    {
+      "check": "shield-tests",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 5.12259990000166
+    },
+    {
+      "check": "startup-check",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 1.7391130999894813
+    },
+    {
+      "check": "offline-workflow",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 3.737625899957493
+    },
+    {
+      "check": "environment",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.8680208999430761
+    },
+    {
+      "check": "source-checksums",
+      "passed": true,
+      "verified_files": 4,
+      "skipped_missing_optional_files": 0
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "family": "clean_clear_sky",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -0.7646494099977674,
+    "bootstrap_95pct_m": [
+      -0.8392449671141486,
+      -0.6723241132561164
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "clean_clear_sky",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -1.584189329482595,
+    "bootstrap_95pct_m": [
+      -1.7423244015496901,
+      -1.3911145432731589
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "clean_urban_multipath",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -0.36083675521090364,
+    "bootstrap_95pct_m": [
+      -0.5279519828460395,
+      -0.21695752842066468
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "clean_urban_multipath",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -0.989175532011993,
+    "bootstrap_95pct_m": [
+      -1.218465544722256,
+      -0.7616083932193031
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "coherent_navigation_deception",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -46.25901110435836,
+    "bootstrap_95pct_m": [
+      -55.575705582132116,
+      -34.454512795167645
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "coherent_navigation_deception",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -42.4929582540812,
+    "bootstrap_95pct_m": [
+      -59.38389553198992,
+      -23.59342541091015
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "gradual_navigation_deception",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": 0.5359028438507725,
+    "bootstrap_95pct_m": [
+      0.3619550470270614,
+      0.8141276114781164
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "gradual_navigation_deception",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -0.48086272490510656,
+    "bootstrap_95pct_m": [
+      -0.8561911015162377,
+      0.05209144576863274
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "jam_or_dropout",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -19.395099343256483,
+    "bootstrap_95pct_m": [
+      -38.40168226722552,
+      -0.38851641928745195
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "jam_or_dropout",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -48.916254808170564,
+    "bootstrap_95pct_m": [
+      -84.00673678685445,
+      -12.081954267731637
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "mixed_faults",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": 9.217566685445714,
+    "bootstrap_95pct_m": [
+      6.746649628448059,
+      11.688483742443369
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "mixed_faults",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": 11.976365124330465,
+    "bootstrap_95pct_m": [
+      8.713286767590018,
+      15.82433551181327
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "recovery",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -34.37092600185093,
+    "bootstrap_95pct_m": [
+      -46.7216921268789,
+      -18.75861956233543
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "recovery",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -28.700059528729497,
+    "bootstrap_95pct_m": [
+      -46.89898147455058,
+      -8.514625917842965
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "satellite_subset_fault",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -24.711704888843933,
+    "bootstrap_95pct_m": [
+      -31.704984158103123,
+      -18.29060194493805
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "satellite_subset_fault",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -24.13218028778523,
+    "bootstrap_95pct_m": [
+      -31.179195505082312,
+      -17.613391945324313
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "signal_quality_anomaly",
+    "ood": false,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -0.7582070982341531,
+    "bootstrap_95pct_m": [
+      -0.8329018691508786,
+      -0.6666893581397345
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  },
+  {
+    "family": "signal_quality_anomaly",
+    "ood": true,
+    "independent_groups": 5,
+    "mean_shield_minus_naive_rmse_m": -1.5719230066320298,
+    "bootstrap_95pct_m": [
+      -1.7349528116200514,
+      -1.3773217610261361
+    ],
+    "caution": "only five trajectories per stratum; descriptive interval"
+  }
+]

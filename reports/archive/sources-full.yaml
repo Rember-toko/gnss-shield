@@ -1,0 +1,84 @@
+baseline_features:
+  homepage: https://github.com/X3I-Inc/gnss-integrity
+  license_terms_url: https://github.com/X3I-Inc/gnss-integrity/blob/main/LICENSE
+  requires_auth: false
+  redistribution_allowed: null
+  formats: [csv]
+  capabilities: [recorded_derived_quality_features, scenario_labels]
+  ground_truth: scenario labels; no paired real IMU/navigation truth
+  estimated_size_bytes: 2000000
+  status: upstream_checkout
+  citation: X3I gnss-integrity pinned commit; TEXBAT lineage asserted by upstream, not independently regenerated
+texbat:
+  homepage: https://radionavlab.ae.utexas.edu/texbat/
+  license_terms_url: https://radionavlab.ae.utexas.edu/texbat/
+  requires_auth: false
+  redistribution_allowed: false
+  formats: [int16_iq, xml]
+  capabilities: [recorded_iq, scenario_metadata]
+  ground_truth: inspect each scenario; no paired IMU
+  estimated_size_bytes: 48000000000
+  status: range_download_supported_by_adapter
+  citation: Humphreys et al., The Texas Spoofing Test Battery, ION GNSS 2012
+fgi_jsdr:
+  homepage: https://www.maanmittauslaitos.fi/en/research/research/gnss-specialists/fgi-gnss-jamming-and-spoofing-dataset-repository-fgi-jsdr
+  license_terms_url: https://etsin.fairdata.fi/
+  requires_auth: null
+  redistribution_allowed: null
+  formats: [collection_specific_iq]
+  capabilities: [recorded_iq, scenario_metadata]
+  ground_truth: collection dependent
+  estimated_size_bytes: null
+  status: manual_collection_selection_required
+zenodo_mixed:
+  homepage: https://zenodo.org/records/15910564
+  license_terms_url: https://zenodo.org/records/15910564
+  requires_auth: null
+  redistribution_allowed: null
+  formats: [ubx, rinex, receiver_logs]
+  capabilities: [observations, interference_metadata]
+  ground_truth: not established
+  estimated_size_bytes: null
+  status: metadata_access_unverified
+urbannav:
+  homepage: https://github.com/IPNL-POLYU/UrbanNavDataset
+  license_terms_url: https://github.com/IPNL-POLYU/UrbanNavDataset/tree/e53717a40c94803cd479a140433f6d803b1a0876#license
+  requires_auth: false
+  redistribution_allowed: true
+  formats: [rinex_3_03, nmea, imu_csv, reference_dms]
+  capabilities: [nominal_receiver_error, hard_negative_candidate, paired_imu_reference]
+  ground_truth: Medium-Urban-1 SPAN-CPT reference; Q codes retained, no per-epoch accuracy bound inferred
+  estimated_size_bytes: 132403880
+  status: acquired_audited_raw_receiver_evaluation_available
+  pinned_commit: e53717a40c94803cd479a140433f6d803b1a0876
+  citation: Hsu et al. 2023, Hong Kong UrbanNav, NAVIGATION 70(4), doi:10.33012/navi.602
+fgi_jammertest:
+  homepage: https://etsin.fairdata.fi/dataset/095782a8-4e31-456e-8719-7021b4c96362
+  license_terms_url: https://etsin.fairdata.fi/dataset/095782a8-4e31-456e-8719-7021b4c96362
+  requires_auth: null
+  redistribution_allowed: null
+  formats: [rinex, sbf]
+  capabilities: [interference_observations]
+  ground_truth: selected experiments; unverified locally
+  estimated_size_bytes: null
+  status: not_acquired
+smartphone_decimeter:
+  homepage: https://www.kaggle.com/competitions/smartphone-decimeter-2023/data
+  license_terms_url: https://www.kaggle.com/competitions/smartphone-decimeter-2023/rules
+  requires_auth: true
+  redistribution_allowed: null
+  formats: [gnss_logs, imu, reference_trajectory]
+  capabilities: [nominal_navigation, hard_negative]
+  ground_truth: drive dependent
+  estimated_size_bytes: 16000000000
+  status: manual_account_and_rules_acceptance
+igs_nominal:
+  homepage: https://igs.bkg.bund.de/
+  license_terms_url: https://igs.bkg.bund.de/
+  requires_auth: null
+  redistribution_allowed: null
+  formats: [rinex, sp3]
+  capabilities: [nominal_observations, ephemeris]
+  ground_truth: reference_station_dependent
+  estimated_size_bytes: null
+  status: optional_not_acquired

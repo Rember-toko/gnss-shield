@@ -1,0 +1,596 @@
+{
+    "raw_recordings_preserved":  true,
+    "deletion_blocked_by_automatic_review":  true,
+    "disk_space_reclaimed_by_archiving":  0,
+    "records":  [
+                    {
+                        "source":  "upstream",
+                        "destination":  "artifacts\\archive\\2026-11-11\\upstream",
+                        "bytes":  21630034,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/fresh-env",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__fresh-env",
+                        "bytes":  935837065,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "data/stress/batch-70000",
+                        "destination":  "artifacts\\archive\\2026-11-11\\data__stress__batch-70000",
+                        "bytes":  86438852,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "data/synthetic/batch-24017",
+                        "destination":  "artifacts\\archive\\2026-11-11\\data__synthetic__batch-24017",
+                        "bytes":  8645152,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/offline-smoke",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__offline-smoke",
+                        "bytes":  112125,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/profile",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__profile",
+                        "bytes":  113280,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/adapters",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__adapters",
+                        "bytes":  60482,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-300-ood0",
+                        "bytes":  107973,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-300-ood1",
+                        "bytes":  108377,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-301-ood0",
+                        "bytes":  109220,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-301-ood1",
+                        "bytes":  109440,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-302-ood0",
+                        "bytes":  109823,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-302-ood1",
+                        "bytes":  110342,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-303-ood0",
+                        "bytes":  110601,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-303-ood1",
+                        "bytes":  110562,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-304-ood0",
+                        "bytes":  110826,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_clear_sky-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_clear_sky-304-ood1",
+                        "bytes":  111086,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-300-ood0",
+                        "bytes":  110399,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-300-ood1",
+                        "bytes":  109551,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-301-ood0",
+                        "bytes":  112886,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-301-ood1",
+                        "bytes":  111473,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-302-ood0",
+                        "bytes":  112533,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-302-ood1",
+                        "bytes":  112881,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-303-ood0",
+                        "bytes":  111695,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-303-ood1",
+                        "bytes":  111519,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-304-ood0",
+                        "bytes":  113543,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/clean_urban_multipath-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__clean_urban_multipath-304-ood1",
+                        "bytes":  112997,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-300-ood0",
+                        "bytes":  111211,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-300-ood1",
+                        "bytes":  111441,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-301-ood0",
+                        "bytes":  112163,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-301-ood1",
+                        "bytes":  112215,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-302-ood0",
+                        "bytes":  113012,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-302-ood1",
+                        "bytes":  113127,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-303-ood0",
+                        "bytes":  113388,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-303-ood1",
+                        "bytes":  113316,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-304-ood0",
+                        "bytes":  114058,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/coherent_navigation_deception-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__coherent_navigation_deception-304-ood1",
+                        "bytes":  114238,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-300-ood0",
+                        "bytes":  110891,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-300-ood1",
+                        "bytes":  111057,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-301-ood0",
+                        "bytes":  111996,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-301-ood1",
+                        "bytes":  112089,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-302-ood0",
+                        "bytes":  112540,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-302-ood1",
+                        "bytes":  112837,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-303-ood0",
+                        "bytes":  113303,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-303-ood1",
+                        "bytes":  113164,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-304-ood0",
+                        "bytes":  113542,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/gradual_navigation_deception-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__gradual_navigation_deception-304-ood1",
+                        "bytes":  112877,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-300-ood0",
+                        "bytes":  106219,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-300-ood1",
+                        "bytes":  106580,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-301-ood0",
+                        "bytes":  107594,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-301-ood1",
+                        "bytes":  107563,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-302-ood0",
+                        "bytes":  108139,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-302-ood1",
+                        "bytes":  108122,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-303-ood0",
+                        "bytes":  108494,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-303-ood1",
+                        "bytes":  108394,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-304-ood0",
+                        "bytes":  108562,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/jam_or_dropout-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__jam_or_dropout-304-ood1",
+                        "bytes":  108685,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-300-ood0",
+                        "bytes":  114358,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-300-ood1",
+                        "bytes":  113122,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-301-ood0",
+                        "bytes":  115124,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-301-ood1",
+                        "bytes":  113219,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-302-ood0",
+                        "bytes":  116215,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-302-ood1",
+                        "bytes":  114937,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-303-ood0",
+                        "bytes":  115056,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-303-ood1",
+                        "bytes":  114608,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-304-ood0",
+                        "bytes":  116770,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/mixed_faults-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__mixed_faults-304-ood1",
+                        "bytes":  115752,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-300-ood0",
+                        "bytes":  111651,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-300-ood1",
+                        "bytes":  111964,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-301-ood0",
+                        "bytes":  112602,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-301-ood1",
+                        "bytes":  112684,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-302-ood0",
+                        "bytes":  113416,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-302-ood1",
+                        "bytes":  113604,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-303-ood0",
+                        "bytes":  113908,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-303-ood1",
+                        "bytes":  113856,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-304-ood0",
+                        "bytes":  114112,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/recovery-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__recovery-304-ood1",
+                        "bytes":  114268,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-300-ood0",
+                        "bytes":  111498,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-300-ood1",
+                        "bytes":  112025,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-301-ood0",
+                        "bytes":  112470,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-301-ood1",
+                        "bytes":  112781,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-302-ood0",
+                        "bytes":  113218,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-302-ood1",
+                        "bytes":  113730,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-303-ood0",
+                        "bytes":  114083,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-303-ood1",
+                        "bytes":  113883,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-304-ood0",
+                        "bytes":  113638,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/satellite_subset_fault-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__satellite_subset_fault-304-ood1",
+                        "bytes":  113982,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-300-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-300-ood0",
+                        "bytes":  110449,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-300-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-300-ood1",
+                        "bytes":  110844,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-301-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-301-ood0",
+                        "bytes":  111584,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-301-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-301-ood1",
+                        "bytes":  111847,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-302-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-302-ood0",
+                        "bytes":  112229,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-302-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-302-ood1",
+                        "bytes":  112718,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-303-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-303-ood0",
+                        "bytes":  113073,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-303-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-303-ood1",
+                        "bytes":  112927,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-304-ood0",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-304-ood0",
+                        "bytes":  112608,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/signal_quality_anomaly-304-ood1",
+                        "destination":  "artifacts\\archive\\2026-11-11\\artifacts__signal_quality_anomaly-304-ood1",
+                        "bytes":  112884,
+                        "operation":  "reversible move"
+                    },
+                    {
+                        "source":  "artifacts/fresh-core",
+                        "destination":  "artifacts/archive/2026-11-11/fresh-core",
+                        "bytes":  750054997,
+                        "operation":  "reversible move after successful fresh install verification"
+                    }
+                ],
+    "archived_bytes":  1812974228
+}

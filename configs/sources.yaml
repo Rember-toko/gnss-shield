@@ -1,0 +1,35 @@
+texbat:
+  homepage: https://radionavlab.ae.utexas.edu/texbat/
+  license_terms_url: https://radionavlab.ae.utexas.edu/texbat/
+  requires_auth: false
+  redistribution_allowed: false
+  formats:
+  - int16_iq
+  - xml
+  capabilities:
+  - recorded_iq
+  - scenario_metadata
+  ground_truth: inspect each scenario; no paired IMU
+  estimated_size_bytes: 48000000000
+  status: range_download_supported_by_adapter
+  citation: Humphreys et al., The Texas Spoofing Test Battery, ION GNSS 2012
+urbannav:
+  homepage: https://github.com/IPNL-POLYU/UrbanNavDataset
+  license_terms_url: https://github.com/IPNL-POLYU/UrbanNavDataset/tree/e53717a40c94803cd479a140433f6d803b1a0876#license
+  requires_auth: false
+  redistribution_allowed: true
+  formats:
+  - rinex_3_03
+  - nmea
+  - imu_csv
+  - reference_dms
+  capabilities:
+  - nominal_receiver_error
+  - hard_negative_candidate
+  - paired_imu_reference
+  ground_truth: Medium-Urban-1 SPAN-CPT reference; Q codes retained, no per-epoch
+    accuracy bound inferred
+  estimated_size_bytes: 132403880
+  status: adapter_available_recordings_acquired_explicitly
+  pinned_commit: e53717a40c94803cd479a140433f6d803b1a0876
+  citation: Hsu et al. 2023, Hong Kong UrbanNav, NAVIGATION 70(4), doi:10.33012/navi.602

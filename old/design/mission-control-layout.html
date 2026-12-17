@@ -1,0 +1,110 @@
+<div id="gnss-layout">
+  <style>
+    #gnss-layout {font-family:Inter,Segoe UI,sans-serif;color:#e5e9ef;background:#0b0e13;border:1px solid #303743;border-radius:10px;overflow:hidden;font-size:13px;line-height:1.5;--gnss-gold:#e9be65;--gnss-cyan:#64c9dc;--gnss-purple:#bba0f1}
+    #gnss-layout *{box-sizing:border-box}
+    #gnss-layout header{padding:20px 110px 16px 20px;border-bottom:1px solid #303743;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+    #gnss-layout h2,#gnss-layout h3,#gnss-layout p{margin:0}
+    #gnss-layout h2{font-size:18px;font-weight:500;letter-spacing:1px}
+    #gnss-layout h3{font-size:13px;font-weight:500}
+    #gnss-layout .sub{color:#a9b4c2;font-size:12px}
+    #gnss-layout .badge{background:#202733;border:1px solid #424c5d;padding:3px 9px;border-radius:4px;font-size:11px}
+    #gnss-layout .bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 20px;border-bottom:1px solid #303743}
+    #gnss-layout button,#gnss-layout select{font:inherit;background:#171d27;color:#e5e9ef;border:1px solid #424c5d;border-radius:4px;padding:7px 11px}
+    #gnss-layout button[aria-selected=true]{background:#e5e9ef;color:#11151c}
+    #gnss-layout button:focus-visible,#gnss-layout input:focus-visible{outline:2px solid #64c9dc;outline-offset:3px}
+    #gnss-layout .workspace{display:grid;grid-template-columns:165px minmax(0,1fr) 220px;min-height:375px}
+    #gnss-layout aside{padding:16px;background:#10151d}
+    #gnss-layout .left{border-right:1px solid #303743}
+    #gnss-layout .right{border-left:1px solid #303743}
+    #gnss-layout .stack{display:grid;gap:14px}
+    #gnss-layout .field{display:grid;gap:5px}
+    #gnss-layout select{max-width:100%;width:100%}
+    #gnss-layout .section-label{color:#a9b4c2;font-size:11px;letter-spacing:1px;text-transform:uppercase}
+    #gnss-layout label{display:flex;gap:7px;align-items:center}
+    #gnss-layout input[type=checkbox]{accent-color:#bba0f1}
+    #gnss-layout .scene{padding:14px 16px;min-width:0}
+    #gnss-layout .scene-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+    #gnss-layout .route{width:100%;height:270px;display:block}
+    #gnss-layout .legend{display:flex;flex-wrap:wrap;gap:10px;font-size:11px}
+    #gnss-layout .legend span{display:flex;align-items:center;gap:5px}
+    #gnss-layout .swatch{width:18px;border-top:2px solid currentColor;display:inline-block}
+    #gnss-layout .reason{padding:10px 0;border-bottom:1px solid #303743}
+    #gnss-layout .reading{display:flex;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #242d3b}
+    #gnss-layout .reading span:last-child{font-variant-numeric:tabular-nums;text-align:right}
+    #gnss-layout .clock{padding:13px 20px;border-top:1px solid #303743;display:grid;gap:8px}
+    #gnss-layout .clockline{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    #gnss-layout input[type=range]{width:100%;accent-color:#d9e0e9}
+    #gnss-layout .lower{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #303743}
+    #gnss-layout .lower>div{padding:16px 20px;min-width:0}
+    #gnss-layout .lower>div+div{border-left:1px solid #303743}
+    #gnss-layout .mini{display:block;width:100%;height:100px}
+    #gnss-layout .detail{padding:22px;display:grid;gap:16px;min-height:430px}
+    #gnss-layout table{border-collapse:collapse;width:100%;font-size:12px}
+    #gnss-layout th,#gnss-layout td{text-align:left;padding:10px;border-bottom:1px solid #303743;font-weight:400}
+    #gnss-layout th{color:#a9b4c2}
+    #gnss-layout .scroll{overflow-x:auto}
+    #gnss-layout footer{padding:10px 20px;border-top:1px solid #303743;color:#a9b4c2;font-size:11px}
+    #gnss-layout [hidden]{display:none!important}
+    @media(max-width:800px){#gnss-layout .workspace{grid-template-columns:140px minmax(0,1fr)}#gnss-layout .right{grid-column:1/-1;border-left:0;border-top:1px solid #303743}#gnss-layout .right .stack{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){#gnss-layout .workspace,#gnss-layout .lower,#gnss-layout .right .stack{grid-template-columns:1fr}#gnss-layout .left{border-right:0;border-bottom:1px solid #303743}#gnss-layout .lower>div+div{border-left:0;border-top:1px solid #303743}#gnss-layout header{padding-right:20px}#gnss-layout .route{height:240px}}
+  </style>
+  <header><div><h2>GNSS SHIELD</h2><div class="sub">Navigation Trust &amp; Fail-Safe Laboratory</div></div><span class="badge">PROPOSED INTERFACE</span></header>
+  <nav class="bar" aria-label="Workspace">
+    <button type="button" data-view="simulation" aria-selected="true">Simulation</button>
+    <button type="button" data-view="evidence" aria-selected="false">Evidence inspector</button>
+    <button type="button" data-view="results" aria-selected="false">Experiment results</button>
+    <span class="sub">Layout preview · illustrative traces · no measured scores</span>
+  </nav>
+  <section data-panel="simulation">
+    <div class="workspace">
+      <aside class="left"><div class="stack">
+        <div class="section-label">Experiment</div>
+        <div class="field"><span>Scenario</span><span class="badge">GNSS loss / recovery</span></div>
+        <div class="field"><span>Source</span><span class="sub">Synthetic observations</span></div>
+        <div class="field"><span>Reproducibility</span><span class="sub">Seed · config · input hash</span></div>
+        <div class="section-label">Visible trajectories</div>
+        <span>GNSS only</span><span>Ordinary fusion</span><span>Candidate Shield</span>
+        <label><input type="checkbox" id="gnss-truth" checked> Evaluator overlay</label>
+        <div class="sub">Legacy and Current Shield available in comparison.</div>
+      </div></aside>
+      <main class="scene">
+        <div class="scene-top"><h3>Route replay</h3><span class="sub">Local ENU · metres</span></div>
+        <svg class="route" viewBox="0 0 420 270" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Illustrative route showing reference, GNSS, fusion and candidate trajectories. No experimental data.">
+          <defs><pattern id="gnss-grid" width="35" height="35" patternUnits="userSpaceOnUse"><path d="M35 0H0V35" fill="none" stroke="#27303b" stroke-width="0.6"/></pattern></defs>
+          <rect x="15" y="12" width="390" height="230" fill="url(#gnss-grid)"/>
+          <g fill="#151d27" stroke="#303b4b"><rect x="105" y="36" width="60" height="50"/><rect x="187" y="36" width="70" height="50"/><rect x="280" y="131" width="70" height="65"/><rect x="115" y="150" width="80" height="55"/></g>
+          <path id="gnss-reference" d="M40 218 L70 120 Q70 108 90 108 L265 108 Q280 108 280 88 L280 45 L375 45" fill="none" stroke="#e5e9ef" stroke-width="2" stroke-dasharray="5 5"/>
+          <path d="M40 220 L72 120 L94 111 L155 108 L205 88 L260 65 L320 35 L385 22" fill="none" stroke="#e9be65" stroke-width="2"/>
+          <path d="M40 219 L70 121 L92 110 L155 109 Q225 100 268 91 L292 68 L340 48" fill="none" stroke="#64c9dc" stroke-width="2"/>
+          <path d="M40 218 L71 120 L92 109 L155 109 L215 109 L265 103" fill="none" stroke="#bba0f1" stroke-width="3"/>
+          <path d="M265 103 L296 100 L340 94" fill="none" stroke="#bba0f1" stroke-width="2" stroke-dasharray="3 5"/>
+          <ellipse id="gnss-ellipse" cx="215" cy="109" rx="25" ry="15" fill="#bba0f1" fill-opacity="0.09" stroke="#bba0f1" stroke-opacity="0.7"/>
+          <circle id="gnss-vehicle" cx="215" cy="109" r="5" fill="#bba0f1"/>
+          <g fill="#a9b4c2" font-size="11"><text x="20" y="263">East →</text><text x="20" y="24">North ↑</text><text x="225" y="231">Schematic environment</text></g>
+        </svg>
+        <div class="legend"><span><i class="swatch" style="color:#e9be65"></i>GNSS</span><span><i class="swatch" style="color:#64c9dc"></i>Fusion</span><span><i class="swatch" style="color:#bba0f1"></i>Candidate</span><span><i class="swatch" style="color:#e5e9ef;border-top-style:dashed"></i>Reference: evaluator only</span></div>
+      </main>
+      <aside class="right"><div class="stack">
+        <div><div class="section-label">Selected method / candidate</div><h3 id="gnss-state">COAST</h3><div class="reason" id="gnss-reason">GNSS absent. Predicting from inertial measurements within the configured service limits.</div></div>
+        <div><div class="section-label">Epoch evidence</div><div class="reading"><span>GNSS update</span><span id="gnss-fix">Absent</span></div><div class="reading"><span>IMU</span><span>Available</span></div><div class="reading"><span>Pre-update NIS</span><span id="gnss-nis">Unavailable</span></div><div class="reading"><span>Trusted-update age</span><span>From runtime log</span></div><div class="reading"><span>Modeled uncertainty</span><span>95% ellipse</span></div></div>
+      </div></aside>
+    </div>
+    <div class="clock"><div class="clockline"><h3>Replay timeline</h3><span class="sub" id="gnss-phase" aria-live="polite">Example phase: bounded coasting</span></div><input id="gnss-time" type="range" min="0" max="100" value="45" aria-label="Explore example replay phases"><div class="clockline sub">Clean reception → GNSS loss → Coast → Unavailable → Recovery</div></div>
+    <div class="lower"><div><h3>Position error versus time</h3><div class="sub">Evaluator only · full timeline retained</div><svg class="mini" viewBox="0 0 400 100" role="img" aria-label="Placeholder for position error chart"><path d="M25 10V75H385" fill="none" stroke="#4a5667"/><path d="M25 70 L95 68 L150 65 L210 48 L275 23 L365 12" fill="none" stroke="#e9be65" stroke-width="2"/><path d="M25 70 L95 69 L150 67 L210 61 L275 44 L365 32" fill="none" stroke="#64c9dc" stroke-width="2"/><text x="130" y="95" fill="#a9b4c2" font-size="11">Illustrative shapes · time (s)</text></svg></div><div><h3>Service and uncertainty</h3><div class="sub">Usable / degraded / unavailable · synchronized cursor</div><div class="reading"><span>Physical position error</span><span>Evaluator measurement</span></div><div class="reading"><span>Reported uncertainty</span><span>Runtime estimate</span></div><div class="reading"><span>Service availability</span><span>Reported separately</span></div></div></div>
+  </section>
+  <section data-panel="evidence" hidden><div class="detail"><div><h3>Evidence inspector</h3><p class="sub">Selected epoch · exact values, units, thresholds and causal explanation</p></div><div class="scroll"><table><thead><tr><th>Channel</th><th>Observed value</th><th>Decision context</th></tr></thead><tbody><tr><td>Innovation / NIS</td><td>Loaded from runtime log</td><td>Pre-update; threshold and degrees of freedom</td></tr><tr><td>Satellite residuals</td><td>When supported by source</td><td>Unavailable in recorded fix-only inputs</td></tr><tr><td>C/N0 / satellite count</td><td>When present</td><td>Units and feature-availability mask</td></tr><tr><td>Policy transition</td><td>Previous → current state</td><td>Rule ID, persistence and recovery checks</td></tr><tr><td>Position service</td><td>Usable / degraded / unavailable</td><td>Accepted-update age and configured limits</td></tr></tbody></table></div><p class="sub">Evaluator reference and synthetic fault annotations remain separate from runtime inputs.</p></div></section>
+  <section data-panel="results" hidden><div class="detail"><div><h3>Experiment results</h3><p class="sub">Identical observations · explicit scoring window · full failures preserved</p></div><div class="scroll"><table><thead><tr><th>Method</th><th>RMSE / P95 / max</th><th>Empirical coverage</th><th>Usable output</th></tr></thead><tbody><tr><td>GNSS only</td><td>Computed result</td><td>Where modeled</td><td>Fix / hold distinguished</td></tr><tr><td>Ordinary fusion</td><td>Computed result</td><td>Computed result</td><td>Computed result</td></tr><tr><td>Legacy Shield</td><td>Frozen baseline</td><td>Computed result</td><td>Computed result</td></tr><tr><td>Current Shield</td><td>Frozen baseline</td><td>Computed result</td><td>Computed result</td></tr><tr><td>Candidate Shield</td><td>After evaluation</td><td>After evaluation</td><td>After evaluation</td></tr></tbody></table></div><p class="sub">Synthetic evidence: fault recall, clean false positives, rejection and recovery latency. Recorded evidence: nominal recording; no confirmed spoofing labels.</p><p class="sub">Run manifest: source hashes · seed · configuration · policy version · evaluation window · exportable data</p></div></section>
+  <footer>Scientific interface concept · all traces illustrative · unavailable service never removes errors from evaluation</footer>
+  <script>
+    (()=>{
+      const root=document.getElementById('gnss-layout');
+      const tabs=Array.from(root.querySelectorAll('[data-view]'));
+      function view(name){tabs.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.view===name)));root.querySelectorAll('[data-panel]').forEach(p=>p.hidden=p.dataset.panel!==name);}
+      function save(){if(window.openai&&window.openai.setWidgetState)window.openai.setWidgetState({modelContent:{screen:tabs.find(b=>b.getAttribute('aria-selected')==='true').dataset.view},privateContent:{time:Number(root.querySelector('#gnss-time').value),truth:root.querySelector('#gnss-truth').checked}}).catch(()=>{});}
+      function phase(){const t=Number(root.querySelector('#gnss-time').value);const state=t<25?'ACCEPT':t<60?'COAST':t<85?'UNAVAILABLE':'RECOVERING';root.querySelector('#gnss-state').textContent=state;root.querySelector('#gnss-reason').textContent={ACCEPT:'Available measurements pass the configured consistency checks.',COAST:'GNSS absent. Predicting from inertial measurements within the configured service limits.',UNAVAILABLE:'Service limit exceeded. Internal prediction retained; no confident position marker.',RECOVERING:'GNSS has returned. Consistency and persistence checks gate guarded reacquisition.'}[state];root.querySelector('#gnss-phase').textContent='Example phase: '+state.toLowerCase();root.querySelector('#gnss-vehicle').style.display=state==='UNAVAILABLE'?'none':'';root.querySelector('#gnss-ellipse').style.display=state==='UNAVAILABLE'?'none':'';root.querySelector('#gnss-fix').textContent=t<25||t>=85?'Present':'Absent';root.querySelector('#gnss-nis').textContent=t<25||t>=85?'From runtime log':'Unavailable';}
+      tabs.forEach(b=>b.addEventListener('click',()=>{view(b.dataset.view);save();}));root.querySelector('#gnss-time').addEventListener('input',phase);root.querySelector('#gnss-time').addEventListener('change',save);root.querySelector('#gnss-truth').addEventListener('change',()=>{root.querySelector('#gnss-reference').style.display=root.querySelector('#gnss-truth').checked?'':'none';save();});
+      function restore(s){if(!s)return;if(s.modelContent&&tabs.some(b=>b.dataset.view===s.modelContent.screen))view(s.modelContent.screen);if(s.privateContent){if(Number.isFinite(s.privateContent.time))root.querySelector('#gnss-time').value=s.privateContent.time;if(typeof s.privateContent.truth==='boolean')root.querySelector('#gnss-truth').checked=s.privateContent.truth;}root.querySelector('#gnss-reference').style.display=root.querySelector('#gnss-truth').checked?'':'none';phase();}
+      restore(window.openai&&window.openai.widgetState);phase();window.addEventListener('openai:set_globals',e=>restore(e.detail&&e.detail.globals&&e.detail.globals.widgetState));
+    })();
+  </script>
+</div>

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "ds2",
+    "n_epochs": 2160,
+    "n_true_spoofed": 1779,
+    "precision": 0.9701492537313433,
+    "recall": 0.9865092748735245,
+    "f1": 0.9782608695652174,
+    "confusion": [
+      [
+        327,
+        54
+      ],
+      [
+        24,
+        1755
+      ]
+    ],
+    "detection_latency_epochs": 2,
+    "epoch_period_s": 0.19999999999998863,
+    "detection_latency_s": 0.39999999999997726,
+    "provenance": "recorded-derived; lineage not independently re-extracted from raw TEXBAT"
+  },
+  {
+    "name": "ds3",
+    "n_epochs": 2156,
+    "n_true_spoofed": 1779,
+    "precision": 0.9684452094090649,
+    "recall": 0.9488476672287802,
+    "f1": 0.9585462805224304,
+    "confusion": [
+      [
+        322,
+        55
+      ],
+      [
+        91,
+        1688
+      ]
+    ],
+    "detection_latency_epochs": 76,
+    "epoch_period_s": 0.19999999999998863,
+    "detection_latency_s": 15.199999999999136,
+    "provenance": "recorded-derived; lineage not independently re-extracted from raw TEXBAT"
+  },
+  {
+    "name": "ds7",
+    "n_epochs": 2205,
+    "n_true_spoofed": 1789,
+    "precision": 0.959214501510574,
+    "recall": 0.7098937954164337,
+    "f1": 0.8159331834243495,
+    "confusion": [
+      [
+        362,
+        54
+      ],
+      [
+        519,
+        1270
+      ]
+    ],
+    "detection_latency_epochs": 33,
+    "epoch_period_s": 0.19999999999998863,
+    "detection_latency_s": 6.599999999999625,
+    "provenance": "recorded-derived; lineage not independently re-extracted from raw TEXBAT"
+  }
+]

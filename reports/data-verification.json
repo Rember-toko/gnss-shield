@@ -1,0 +1,22 @@
+[
+  {
+    "manifest": "data\\manifests\\cleanStatic-0-1999999.json",
+    "path": "data\\raw\\texbat\\cleanStatic-0-1999999.iq",
+    "valid": true
+  },
+  {
+    "manifest": "data\\manifests\\urbannav-medium.json",
+    "path": "data\\raw\\urbannav-medium\\truth.txt",
+    "valid": true
+  },
+  {
+    "manifest": "data\\manifests\\urbannav-medium.json",
+    "path": "data\\raw\\urbannav-medium\\imu.csv",
+    "valid": true
+  },
+  {
+    "manifest": "data\\manifests\\urbannav-medium.json",
+    "path": "data\\raw\\urbannav-medium\\gnss.zip",
+    "valid": true
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "provenance": "hybrid_replay",
+    "config": {
+      "scenario": "ds2",
+      "detector": "isolation_forest",
+      "contamination": 0.05,
+      "ae_epochs": 40,
+      "clean_csv": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat\\cleanStatic\\features.csv",
+      "data_root": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat",
+      "trajectory_kind": "turns",
+      "pre_attack_s": 30.0,
+      "post_attack_s": 45.0,
+      "attack_duration_s": null,
+      "recovery_s": 45.0,
+      "flagged_trust_weight": 0.05,
+      "seed": 42
+    },
+    "metrics": {
+      "scenario": "ds2",
+      "detector": "isolation_forest",
+      "flagged_trust_weight": 0.05,
+      "naive": {
+        "overall": 31.014371777065985,
+        "pre": 2.334557501960159,
+        "attack": 39.99044124950756,
+        "recovery": null
+      },
+      "integrity_real": {
+        "overall": 38.079686233293884,
+        "pre": 2.4373396107407648,
+        "attack": 49.116012920925485,
+        "recovery": null
+      },
+      "integrity_oracle": {
+        "overall": 24.325961069543666,
+        "pre": 2.334557501960159,
+        "attack": 31.344008817825493,
+        "recovery": null
+      },
+      "detector_recall_in_attack": 0.8695652173913043,
+      "detector_fp_pre_attack": 0.3333333333333333,
+      "detector_fp_recovery": null,
+      "n_gps_fixes": 76,
+      "bounded_attack": false
+    }
+  },
+  {
+    "provenance": "hybrid_replay",
+    "config": {
+      "scenario": "ds2",
+      "detector": "isolation_forest",
+      "contamination": 0.05,
+      "ae_epochs": 40,
+      "clean_csv": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat\\cleanStatic\\features.csv",
+      "data_root": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat",
+      "trajectory_kind": "turns",
+      "pre_attack_s": 30.0,
+      "post_attack_s": 45.0,
+      "attack_duration_s": 25,
+      "recovery_s": 45.0,
+      "flagged_trust_weight": 0.05,
+      "seed": 42
+    },
+    "metrics": {
+      "scenario": "ds2",
+      "detector": "isolation_forest",
+      "flagged_trust_weight": 0.05,
+      "naive": {
+        "overall": 21.03234572123729,
+        "pre": 2.5928171458027274,
+        "attack": 36.74316700574473,
+        "recovery": 15.103063394788574
+      },
+      "integrity_real": {
+        "overall": 21.197690756115065,
+        "pre": 2.5068872030730787,
+        "attack": 40.305812276060365,
+        "recovery": 9.55476370624549
+      },
+      "integrity_oracle": {
+        "overall": 11.292151400351091,
+        "pre": 2.5928171458027274,
+        "attack": 21.290262173434574,
+        "recovery": 5.187999968635462
+      },
+      "detector_recall_in_attack": 0.7307692307692307,
+      "detector_fp_pre_attack": 0.3333333333333333,
+      "detector_fp_recovery": 0.0,
+      "n_gps_fixes": 101,
+      "bounded_attack": true
+    }
+  },
+  {
+    "provenance": "hybrid_replay",
+    "config": {
+      "scenario": "ds7",
+      "detector": "isolation_forest",
+      "contamination": 0.05,
+      "ae_epochs": 40,
+      "clean_csv": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat\\cleanStatic\\features.csv",
+      "data_root": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat",
+      "trajectory_kind": "turns",
+      "pre_attack_s": 30.0,
+      "post_attack_s": 45.0,
+      "attack_duration_s": null,
+      "recovery_s": 45.0,
+      "flagged_trust_weight": 0.05,
+      "seed": 42
+    },
+    "metrics": {
+      "scenario": "ds7",
+      "detector": "isolation_forest",
+      "flagged_trust_weight": 0.05,
+      "naive": {
+        "overall": 31.114988509279147,
+        "pre": 2.334557501960159,
+        "attack": 40.124296130082136,
+        "recovery": 30.319165711879677
+      },
+      "integrity_real": {
+        "overall": 35.94057057527105,
+        "pre": 2.6148863955318977,
+        "attack": 46.35022203939409,
+        "recovery": 35.08049498744472
+      },
+      "integrity_oracle": {
+        "overall": 24.37569391133014,
+        "pre": 2.334557501960159,
+        "attack": 31.40637298185358,
+        "recovery": 35.53229319935993
+      },
+      "detector_recall_in_attack": 0.37777777777777777,
+      "detector_fp_pre_attack": 0.13333333333333333,
+      "detector_fp_recovery": 0.0,
+      "n_gps_fixes": 76,
+      "bounded_attack": false
+    }
+  },
+  {
+    "provenance": "hybrid_replay",
+    "config": {
+      "scenario": "ds7",
+      "detector": "isolation_forest",
+      "contamination": 0.05,
+      "ae_epochs": 40,
+      "clean_csv": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat\\cleanStatic\\features.csv",
+      "data_root": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\upstream\\gnss-integrity\\data\\texbat",
+      "trajectory_kind": "turns",
+      "pre_attack_s": 30.0,
+      "post_attack_s": 45.0,
+      "attack_duration_s": 25,
+      "recovery_s": 45.0,
+      "flagged_trust_weight": 0.05,
+      "seed": 42
+    },
+    "metrics": {
+      "scenario": "ds7",
+      "detector": "isolation_forest",
+      "flagged_trust_weight": 0.05,
+      "naive": {
+        "overall": 21.03234572123729,
+        "pre": 2.5928171458027274,
+        "attack": 36.74316700574473,
+        "recovery": 15.103063394788574
+      },
+      "integrity_real": {
+        "overall": 19.140265362717194,
+        "pre": 2.565280792038238,
+        "attack": 34.8372421879823,
+        "recovery": 11.623514570767151
+      },
+      "integrity_oracle": {
+        "overall": 11.292151400351091,
+        "pre": 2.5928171458027274,
+        "attack": 21.290262173434574,
+        "recovery": 5.187999968635462
+      },
+      "detector_recall_in_attack": 0.5769230769230769,
+      "detector_fp_pre_attack": 0.13333333333333333,
+      "detector_fp_recovery": 0.0,
+      "n_gps_fixes": 101,
+      "bounded_attack": true
+    }
+  }
+]

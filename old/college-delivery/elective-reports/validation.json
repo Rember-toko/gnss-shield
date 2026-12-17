@@ -1,0 +1,9 @@
+{
+  "pages_per_report": 21,
+  "figures_per_report": 5,
+  "numbered_equations_per_report": 19,
+  "html_overflow": false,
+  "pdf_text_checks": "passed",
+  "pdf_visual_review": "all 42 pages rendered with Poppler and inspected in contact sheet",
+  "runtime_changes": false
+}

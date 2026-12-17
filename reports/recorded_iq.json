@@ -1,0 +1,11 @@
+[
+  {
+    "manifest": "data\\manifests\\cleanStatic-0-1999999.json",
+    "provenance": "recorded",
+    "windows": 7,
+    "sample_count": 500000,
+    "mean_power": 5560491.93744,
+    "ground_truth": "unavailable",
+    "detection_evaluation": "not identifiable from tiny unlabelled excerpt"
+  }
+]

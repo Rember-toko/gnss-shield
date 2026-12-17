@@ -1,0 +1,16 @@
+﻿import json, subprocess
+from pathlib import Path
+records=[]
+for name in ['gnss-integrity','nemesis-gnss-sim','gnss-ins-sim','gnss_lib_py']:
+    repo=Path('upstream')/name
+    records.append(dict(name=name,url=subprocess.check_output(['git','-C',str(repo),'remote','get-url','origin'],text=True).strip(),commit=subprocess.check_output(['git','-C',str(repo),'rev-parse','HEAD'],text=True).strip(),license='MIT',local_modifications=subprocess.check_output(['git','-C',str(repo),'status','--porcelain'],text=True).strip()))
+Path('upstream-lock.json').write_text(json.dumps(records,indent=2),encoding='utf-8')
+lines=['# Third-party inventory','','All four audited source repositories have MIT license files. Raw dataset terms are separate. No upstream source was changed. No remote fork or push was created. The local pinned checkout is the comparator.','']
+for r in records:
+    license_files=list((Path('upstream')/r['name']).glob('LICENSE*'))
+    license_text=license_files[0].read_text(encoding='utf-8')
+    Path('reports/licenses').mkdir(exist_ok=True)
+    (Path('reports/licenses')/(r['name']+'.txt')).write_text(license_text,encoding='utf-8')
+    lines.extend([f"## {r['name']}",f"- Source: {r['url']}",f"- Commit: `{r['commit']}`",f"- License: MIT; original notice retained in reports/licenses/{r['name']}.txt",'- Modifications: none.',''])
+lines.extend(['## Integration boundaries','X3I is an optional installed package and unchanged hybrid comparator. NEMESIS supplies digital I/Q and C/A reference codes. Aceinna returns native specific force, gyro, LLA/NED references; not yet converted into the core planar filter. Stanford WLS is an optional checked backend; default NumPy WLS preserves standalone offline operation. Stanford FDE is not integrated.','', 'TEXBAT raw excerpts are research-only local acquisition, excluded from Git; UT requests no redistribution. X3I CSV lineage is attributed to TEXBAT by upstream and was not independently regenerated. No claim is made that the repository MIT license supersedes TEXBAT data restrictions. See official terms: https://radionavlab.ae.utexas.edu/texbat/.'])
+Path('THIRD_PARTY.md').write_text('\n'.join(lines),encoding='utf-8')

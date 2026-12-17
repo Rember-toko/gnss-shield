@@ -1,0 +1,29 @@
+{
+  "features": [
+    "mean_cn0",
+    "std_cn0",
+    "delta_cn0",
+    "satellite_count",
+    "residual_per_dof"
+  ],
+  "train_groups": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "calibration_groups": [
+    200,
+    201,
+    202,
+    203,
+    204
+  ],
+  "target_clean_epoch_fpr": 0.01,
+  "threshold": 0.6264173976540367,
+  "raw_iq_features_used": false
+}

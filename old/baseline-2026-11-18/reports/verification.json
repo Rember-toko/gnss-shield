@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "python_executable": "D:\\D_backup\\Projects\\GNSS_spoofing_simulation\\.venv\\Scripts\\python.exe",
+  "checks": [
+    {
+      "check": "shield-tests",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 11.425103599991417
+    },
+    {
+      "check": "startup-check",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 1.2771102999977302
+    },
+    {
+      "check": "offline-workflow",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 4.145779299986316
+    },
+    {
+      "check": "environment",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 0.9353050999925472
+    },
+    {
+      "check": "source-checksums",
+      "passed": true,
+      "verified_files": 4,
+      "skipped_missing_optional_files": 0
+    }
+  ]
+}

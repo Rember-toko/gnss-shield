@@ -1,0 +1,17 @@
+"""Fresh-environment smoke with outbound Python socket connections blocked."""
+import socket
+from pathlib import Path
+
+def blocked(*args,**kwargs): raise RuntimeError('network forbidden in offline smoke')
+socket.socket.connect=blocked
+socket.create_connection=blocked
+
+from gnss_shield.evaluate import experiment,fit_default
+from gnss_shield.iq import generated_window,features
+
+model=fit_default('artifacts/offline-model.joblib')
+r,*_=experiment('recovery',906,model=model,export='artifacts/offline-smoke')
+iq,fmt,_=generated_window(2)
+assert features(iq,fmt.sample_rate_hz)['sample_count']==8184
+assert r['methods']['hybrid_shield']['horizontal_rmse_m']>0
+print('PASS: offline clean-fit, calibration, navigation comparison, Parquet exports and actual I/Q; sockets blocked')

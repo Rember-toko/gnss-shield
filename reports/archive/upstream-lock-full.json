@@ -1,0 +1,30 @@
+[
+  {
+    "name": "gnss-integrity",
+    "url": "https://github.com/X3I-Inc/gnss-integrity.git",
+    "commit": "14dde2c687d869b69020cc4ba5f99ded2bdeefe6",
+    "license": "MIT",
+    "local_modifications": ""
+  },
+  {
+    "name": "nemesis-gnss-sim",
+    "url": "https://github.com/kavishka-dot/nemesis-gnss-sim.git",
+    "commit": "b1f80eb64f41d9179a3e01c7a80a1d5d8901a08a",
+    "license": "MIT",
+    "local_modifications": ""
+  },
+  {
+    "name": "gnss-ins-sim",
+    "url": "https://github.com/Aceinna/gnss-ins-sim.git",
+    "commit": "966ff271bf21d08fbd0e31d1eb47fa5f3acef8d3",
+    "license": "MIT",
+    "local_modifications": ""
+  },
+  {
+    "name": "gnss_lib_py",
+    "url": "https://github.com/Stanford-NavLab/gnss_lib_py.git",
+    "commit": "3a5c43cdf9121b68414ec87cd3666b761f0faf8d",
+    "license": "MIT",
+    "local_modifications": ""
+  }
+]

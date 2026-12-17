@@ -1,0 +1,19 @@
+# Frozen before reference-error evaluation; same settings for every receiver/policy.
+version: 1
+orientation: body_to_enu_xyzw
+prefix_seconds: 120
+gnss_sigma_horizontal_m: 3.0
+gnss_sigma_vertical_m: 5.0
+acceleration_noise_density: 0.25
+body_bias_random_walk: 0.002
+initial_velocity_sigma_m_s: 5.0
+initial_bias_sigma_m_s2: 0.1
+antenna_in_body_m: [0.0, 0.86, -0.31]
+span_in_body_m: [0.0, 0.0, 0.14]
+max_imu_gap_s: 0.02
+reference_alignment_tolerance_s: 0.05
+# Display/service validity limits, not a retuned detector or accuracy guarantee.
+max_unassisted_coast_s: 30
+max_horizontal_sigma_m: 50
+# Shield uses the existing Policy: horizontal NIS, five stable recovery fixes,
+# and a conservative 25m recovery envelope. No real-session threshold tuning.

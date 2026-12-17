@@ -1,0 +1,42 @@
+{
+  "aceinna": {
+    "status": "verified_native_adapter",
+    "shapes": {
+      "time": [
+        1000
+      ],
+      "accel": [
+        1000,
+        3
+      ],
+      "gyro": [
+        1000,
+        3
+      ],
+      "ref_pos": [
+        1000,
+        3
+      ],
+      "ref_vel": [
+        1000,
+        3
+      ],
+      "ref_att_euler": [
+        1000,
+        3
+      ],
+      "gps": [
+        20,
+        6
+      ]
+    },
+    "frame": "ref_frame=0; position LLA radians/metres, velocity NED; body specific force includes gravity",
+    "core_filter_integration": "unavailable: attitude/gravity/time alignment conversion not implemented"
+  },
+  "stanford": {
+    "status": "verified_optional_wls_backend",
+    "solution_difference_m": 0.0,
+    "satellite_time_frame": "reception ECEF; sv_rx_time=True",
+    "fde": "core uses own bounded single-fault exclusion; Stanford FDE not integrated"
+  }
+}

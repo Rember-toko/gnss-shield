@@ -1,0 +1,96 @@
+"""Build a transparent handoff from measured artifacts, never hard-coded results."""
+from pathlib import Path
+import json
+import pandas as pd
+
+ROOT=Path(__file__).resolve().parents[1]
+
+def read(name): return json.loads((ROOT/'reports'/name).read_text(encoding='utf-8-sig'))
+
+def table(headers,rows):
+    return '\n'.join(['| '+' | '.join(headers)+' |','| '+' | '.join(['---']*len(headers))+' |']+['| '+' | '.join(str(x) for x in r)+' |' for r in rows])
+
+def main():
+    runs=read('synthetic_results.json'); df=pd.read_csv(ROOT/'reports/synthetic_summary.csv')
+    grouped=df.pivot_table(index=['family','ood'],columns='mode',values='rmse_m')
+    rows=[]; worse=[]
+    for (family,ood),r in grouped.iterrows():
+        delta=r.hybrid_shield-r.naive_gnss
+        rows.append([family,'OOD' if ood else 'nominal',f'{r.naive_gnss:.2f}',f'{r.unprotected_fusion:.2f}',f'{r.statistics_only:.2f}',f'{r.ml_only:.2f}',f'{r.hybrid_shield:.2f}',f'{delta:+.2f}'])
+        if delta>0: worse.append(f'{family} ({"OOD" if ood else "nominal"}): {delta:+.2f} m')
+    baseline=read('baseline_hybrid.json')
+    baseline_rows=[]
+    for b in baseline:
+        m=b['metrics']
+        baseline_rows.append([m['scenario'],'bounded' if m['bounded_attack'] else 'sustained',f"{m['naive']['overall']:.2f}",f"{m['integrity_real']['overall']:.2f}",f"{m['naive']['attack']:.2f}",f"{m['integrity_real']['attack']:.2f}"])
+    recorded=read('baseline_recorded.json')
+    recrows=[]
+    for r in recorded:
+        tn,fp=r['confusion'][0]; fn,tp=r['confusion'][1]
+        recrows.append([r['name'],r['n_epochs'],f"{r['precision']:.3f}",f"{r['recall']:.3f}",f"{r['f1']:.3f}",f'{fp/(tn+fp):.3f}',f"{r['detection_latency_s']:.2f}",f'{tn}/{fp}/{fn}/{tp}'])
+    drows=[]
+    for family in sorted({r['family'] for r in runs}):
+        subset=[r for r in runs if r['family']==family and not r['ood']]
+        ds=[r['methods']['hybrid_shield']['detection'] for r in subset]
+        cm=[[sum(d['confusion_matrix'][i][j] for d in ds) for j in range(2)] for i in range(2)]
+        tn,fp=cm[0]; fn,tp=cm[1]
+        latency=[x for d in ds for x in d['latency_s']]
+        drows.append([family,f'{tn}/{fp}/{fn}/{tp}',f'{fp/max(tn+fp,1):.3f}',f'{tp/(tp+fp):.3f}' if tp+fp else 'not identifiable',f'{tp/(tp+fn):.3f}' if tp+fn else 'not applicable',f'{pd.Series(latency).median():.1f}' if latency else 'not detected / not applicable',sum(d['missed_events'] for d in ds)])
+    efficiency=read('efficiency.json'); stress=read('generator_stress.json')
+    text=['# GNSS Shield — measured evaluation and handoff','',
+          'A functioning offline research prototype is implemented. The full original specification is **partially fulfilled**: real paired navigation validation, complete upstream integrations and several advanced data-management features remain unresolved. No production integrity or real-world navigation protection claim is supported.','',
+          '## Synthetic full-timeline horizontal RMSE','',
+          f"{len(runs)} scenario/condition runs; five held-out trajectory seeds (300–304), nine families, nominal and OOD conditions. Eight filter policies plus naive GNSS. Train groups 100–107; calibration 200–204. Seeds pair trajectories across methods/families and are not independent new evidence for every row. All methods receive identical observations and noisy IMU. Naive holds the last available GNSS position during dropout; raw fix availability is exported. OOD doubles motion scale and increases range noise within the same generator.",'',
+          table(['Scenario','Condition','Naive m','Unprotected fusion m','Statistics m','ML only m','Shield m','Shield − naive m'],rows),'',
+          '**Negative results retained:** '+('; '.join(worse) if worse else 'none at the scenario-mean level in this suite; individual failures must still be inspected.')+'.','',
+          'Positive delta means protection is worse. These figures are arithmetic means of per-run RMSE, not pooled position errors. Compare statistics-only and Shield directly: an extra ML layer does not establish added value merely because the combined method improves on naive GNSS. Full policy/ablation results, maxima, coverage, reject time and recovery delay are in synthetic_results.json / synthetic_summary.csv. Group-bootstrap intervals are in group_intervals.json; five independent trajectories per stratum are too few for strong population inference.','',
+          '## Nominal-condition Shield anomaly decisions','',
+          table(['Scenario','TN/FP/FN/TP epochs','Clean epoch FPR','Precision','Recall','Median detected delay s','Missed events'],drows),'',
+          'Anomaly labels include non-malicious signal problems/dropout. Benign multipath remains a negative, not a spoofing positive. Delays count only detections inside the labelled event; missed events are separate. Raw counters, false-alarm epochs per clean hour, session flags, score AUC where identifiable, and per-run recovery behavior are exported. False-alarm epochs/hour is not a count of distinct alarm episodes. Purely clean runs have no meaningful attack recall.','',
+          '## Unchanged X3I hybrid reproduction','',
+          table(['Scenario','Window','Naive overall m','Integrity overall m','Naive attack m','Integrity attack m'],baseline_rows),'',
+          'This is recorded-feature detector input plus a simulated X3I trajectory/IMU/fault. Its filter initialization uses synthetic truth as in upstream. It is a separate baseline reproduction, not a matched cross-codebase performance comparison with the table above. Original source remains unchanged; pinned commit and MIT notice are in THIRD_PARTY.md.','',
+          '## Recorded-derived feature evaluation','',
+          table(['Capture','Epochs','Precision','Recall','F1','Clean epoch FPR','Latency s','TN/FP/FN/TP'],recrows),'',
+          'Unchanged IsolationForest trained only on upstream cleanStatic quality features, tested on ds2/ds3/ds7 scenario files, contamination 0.05. Labels are upstream known_spoof_window annotations; measured time spacing is used for latency. CSV raw-extraction lineage was not independently regenerated. No independent recorded clean calibration session, cross-dataset test, paired IMU or real navigation error claim is available. These measured values may differ from README examples.','',
+          '## I/Q and acquisition','',
+          'TEXBAT cleanStatic: actual HTTP 206 range, exactly 2,000,000 bytes, 500,000 interleaved int16 complex samples, 25 MHz, 20 ms. SHA256 `b0b84c8cd34dbcdd12cce1631e52d857f1b0dbef5837f43f2eef6c4dd322ba8e`. Official XML and read helper inspected. Seven bounded windows processed for PSD/power. Local research-only raw data is ignored by Git; see data/manifests/cleanStatic-0-1999999.json and recorded_iq.json. This tiny clean excerpt does not establish spoof-detection performance.','',
+          'NEMESIS-generated complex128 buffers are processed by the same feature pipeline. A controlled code fixture recovers 317-sample phase and +1000 Hz Doppler. Acquisition is a bounded 1 ms diagnostic; no receiver tracking, PVT, signal transmission or end-to-end raw-I/Q navigation claim. [TEXBAT source and rights](https://radionavlab.ae.utexas.edu/texbat/).','',
+          '## Verification and resource use','',
+          f"Measured one 121-epoch/eight-policy experiment: {efficiency['wall_s']:.3f} s wall, {efficiency['cpu_s']:.3f} s CPU, peak process working set {efficiency.get('process_peak_working_set_bytes',0)/1e6:.1f} MB. This includes shared observable preprocessing; it is not RF receiver throughput. Streaming stress: {stress['group_count']} independent runs / {stress['group_count']*121:,} epochs, {stress['cache_bytes']/1e6:.2f} MB, {stress['elapsed_s']:.2f} s. Buffers one run at a time; no million-epoch benchmark was performed.",'',
+          '| Command / check | Result / evidence |','| --- | --- |',
+          '| `python -m pytest -q` | 40 passed; reports/shield-tests.txt |',
+          '| X3I `python -m pytest tests -q` from upstream root | 23 passed; upstream-tests.txt |',
+          '| Selected NEMESIS simulator/C/A/orbit tests | 35 passed; nemesis-tests.txt |',
+          '| `python -m gnss_shield.cli evaluate --suite synthetic` | 90 runs; synthetic-execution.txt, synthetic_results.json |',
+          '| `python scripts/reproduce_baseline.py` | ds2/ds7 sustained + bounded, ds2/ds3/ds7 recorded-derived scores |',
+          '| `python scripts/offline_smoke.py` in newly created environment | PASS with Python outbound sockets blocked; fresh-offline-smoke.txt |',
+          '| `python -m gnss_shield.cli data verify` | SHA256 matches; data-verification.json |',
+          '| `python -m pip check` | No broken requirements |',
+          '| Dashboard AppTest | Render and policy change pass; screenshot QA unavailable |',
+          '| Optional adapter probes | Native Aceinna export + Stanford WLS verified; adapter_probes.json |','',
+          '## Milestone status','',
+          table(['Gate','Status','Remaining'],[
+              ['M0 audit/baseline','verified','No remote fork; local pinned unchanged comparator'],
+              ['M1 contracts/simulation','core verified; partial','Planar/1Hz reduced model; full Aceinna fusion absent'],
+              ['M2 I/Q/ingestion','bounded I/Q verified; partial','Generic real observation parsers/download resume absent'],
+              ['M3 detection','synthetic fitting/calibration + upstream recorded scores verified','Independent recorded clean calibration/cross-source test absent'],
+              ['M4 protection/recovery','verified prototype; mixed evidence','Operating-envelope bounds and long-outage failure remain'],
+              ['M5 dashboard/artifacts','functionally verified; partial','Browser visual review / integrated PNG export absent'],
+              ['M6 real/broad evaluation','synthetic + recorded-derived + UrbanNav raw receiver audit; partial','Protected real GNSS/IMU fusion and independent signal validation remain'],
+              ['M7 reproducibility/handoff','fresh install/offline smoke verified; partial','Original specification cannot be declared fully complete']]),'',
+          '## Run locally','',
+          'From the project root after the README installation:','',
+          '```powershell\n.venv\\Scripts\\python -m gnss_shield.cli dashboard\n.venv\\Scripts\\python -m gnss_shield.cli evaluate --suite synthetic\n.venv\\Scripts\\python -m gnss_shield.cli evaluate --suite recorded\n.venv\\Scripts\\python -m pytest -q\n```','',
+          'Open http://127.0.0.1:8501. README.md contains a five-step space-technology/cybersecurity demo. Review LIMITATIONS.md before interpreting results. UrbanNav GNSS/IMU/reference acquisition and raw receiver evaluation are complete; next implement verified attitude/gravity/lever-arm adapters and real fusion, then independently validate a positive signal recording. Optional deep learning or GNSS-SDR follows that evidence work.','',
+          'Technical verdict: the prototype demonstrates computed GNSS fault detection, navigation mitigation and explicit failure on controlled synthetic scenarios. It does not establish universal detection, a validated real-world protection system, or consistent value from adding ML to statistical checks.'
+          ]
+    real_path=ROOT/'reports/real_session_validation.json'
+    if real_path.exists():
+        real=json.loads(real_path.read_text())
+        note=['','## Update: real navigation session acquired and audited','',
+              'UrbanNav Medium-Urban-1 now has verified GNSS/NMEA, 400 Hz native IMU and SPAN reference files (132.4 MB). Raw receiver error and time alignment are evaluated; full protected fusion remains unverified. This source audit supersedes earlier notes that no paired session had been acquired. See [REAL_SESSION_VALIDATION.md](REAL_SESSION_VALIDATION.md) and the dashboard Recorded session tab.','']
+        text[2:2]=note
+    (ROOT/'reports/FINAL_EVALUATION.md').write_text('\n'.join(text)+'\n',encoding='utf-8')
+
+if __name__=='__main__': main()

@@ -1,0 +1,23 @@
+[
+  {
+    "url": "https://www.dropbox.com/sh/2haoy68xekg95zl/AAAkcN4FwhFxkPY1lXsxbJrxa?dl=0",
+    "status": 200,
+    "bytes": 264453,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://www.dropbox.com/scl/fo/6t0q4e9ewpdsy8285z8o7/ABr_jr3-MYJCyIfmsnu3CK4?rlkey=wdoovls8uftjh0wfobscvq08x&dl=0"
+  },
+  {
+    "url": "https://www.dropbox.com/s/twsvwftucoytfpc/UrbanNav_TST_GT_raw.txt?dl=0",
+    "status": 200,
+    "bytes": 220423,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://www.dropbox.com/scl/fi/9osse97q6wn2brnz44gjl/UrbanNav_TST_GT_raw.txt?rlkey=wb3x0g86hpjpjus9uggh3jtl8&dl=0"
+  },
+  {
+    "url": "https://www.dropbox.com/s/2rh1rs15ihpf63u/xsense_imu_medium_urban1.csv?dl=0",
+    "status": 200,
+    "bytes": 220620,
+    "content_type": "text/html; charset=utf-8",
+    "final_url": "https://www.dropbox.com/scl/fi/do19ot5tdzoh9fce9116d/xsense_imu_medium_urban1.csv?rlkey=gv75xb0xsgvkqqe95jcx5kl12&dl=0"
+  }
+]

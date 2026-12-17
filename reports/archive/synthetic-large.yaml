@@ -1,0 +1,5 @@
+master_seed: 50000
+runs: 10000
+duration_s: 120
+output_dir: data/synthetic-large
+max_disk_gb: 2

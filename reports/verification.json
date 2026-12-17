@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "python_version": "3.11.9",
+  "checks": [
+    {
+      "check": "shield-tests",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 10.050525500000049
+    },
+    {
+      "check": "startup-check",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 1.6700933000001896
+    },
+    {
+      "check": "mission-startup-check",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 1.929004999999961
+    },
+    {
+      "check": "offline-workflow",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 5.5472389999999905
+    },
+    {
+      "check": "environment",
+      "passed": true,
+      "exit_code": 0,
+      "elapsed_s": 1.2808978999999
+    },
+    {
+      "check": "source-checksums",
+      "passed": true,
+      "verified_files": 4,
+      "skipped_missing_optional_files": 0
+    }
+  ]
+}

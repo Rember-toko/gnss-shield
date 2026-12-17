@@ -1,0 +1,22 @@
+﻿import numpy as np,pandas as pd
+from scipy.spatial.transform import Rotation
+from gnss_shield.nav import lla_to_ecef,enu_rotation
+folder='artifacts/recorded/urbannav-medium/'
+i=pd.read_parquet(folder+'imu-native.parquet'); f=pd.read_parquet(folder+'ublox.f9p.splitter-fixes.parquet')
+t=(i.utc_unix_ns.to_numpy(dtype='int64')-i.utc_unix_ns.iloc[0])/1e9
+r=Rotation.from_quat(i[[f'orientation_{c}' for c in 'xyzw']].to_numpy())
+a=i[[f'specific_force_{c}_m_s2' for c in 'xyz']].to_numpy(); w=i[[f'gyro_{c}_rad_s' for c in 'xyz']].to_numpy()
+for end in (10,20,60):
+ m=t<end
+ print('prefix',end,'rotated specific force',np.mean(r[m].apply(a[m]),axis=0),'gyro mean',w[m].mean(axis=0),'force std',a[m].std(axis=0))
+origin=tuple(f[['latitude_deg','longitude_deg','height_ellipsoid_m']].iloc[0]); rot=enu_rotation(origin); pos=(np.array([lla_to_ecef(*v) for v in f[['latitude_deg','longitude_deg','height_ellipsoid_m']].to_numpy()])-lla_to_ecef(*origin))@rot.T
+ft=f.utc_unix_s.to_numpy()-i.utc_unix_ns.iloc[0]/1e9
+j=np.searchsorted(t,ft).clip(0,len(t)-1)
+# Compare independent GNSS displacement to rotated body forward +Y; no truth used.
+dpos=pos[5:,:2]-pos[:-5,:2]; dt=np.diff(ft,n=1); v=np.linalg.norm(dpos,axis=1)/(ft[5:]-ft[:-5])
+qf=r[j[5:]].apply(np.tile([0,1,0],(len(dpos),1)))[:,:2]
+angle=np.rad2deg(np.arctan2(qf[:,0]*dpos[:,1]-qf[:,1]*dpos[:,0],np.sum(qf*dpos,axis=1)))
+for end in (120,240,800):
+ m=(ft[5:]<end)&(v>3)
+ print('GNSS forward heading prefix',end,'n',m.sum(),'median signed/abs',np.median(angle[m]),np.median(abs(angle[m])))
+print('first fix times',ft[:5])

@@ -1,0 +1,18 @@
+import requests,re,json
+from pathlib import Path
+from urllib.parse import urlparse,parse_qs,urlencode,urlunparse
+readme=Path('reports/real_session_audit/README.md').read_text(encoding='utf-8')
+urls=re.findall(r'https://www\.dropbox\.com/[^)\s]+',readme)
+selected=[u for u in urls if 'xsense_imu_medium_urban1.csv' in u or 'UrbanNav_TST_GT_raw.txt' in u or '/sh/2haoy68' in u]
+out=Path('reports/real_session_audit'); summary=[]
+for u in dict.fromkeys(selected):
+    r=requests.get(u,timeout=30); record=dict(url=u,status=r.status_code,bytes=len(r.content),content_type=r.headers.get('content-type'),final_url=r.url)
+    if '/sh/' in u:
+        (out/'gnss_folder.html').write_bytes(r.content)
+        print('folder',record)
+    else:
+        direct=u.replace('dl=0','dl=1')
+        with requests.get(direct,stream=True,timeout=30) as response:
+            print('file headers',direct,response.status_code,dict(response.headers)); print('preview',next(response.iter_content(500),b'')[:300])
+    summary.append(record)
+(out/'access_probe.json').write_text(json.dumps(summary,indent=2))

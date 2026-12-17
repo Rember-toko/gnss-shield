@@ -1,0 +1,10 @@
+seed: 42
+scenario: combined
+duration_s: 8
+policy: candidate
+hopping: true
+flood_per_slot: 10
+queue_size: 8
+verify_per_slot: 4
+snr_db: 12
+js_db: 12

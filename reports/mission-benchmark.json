@@ -1,0 +1,32 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "scenario": "v1/Unknown disturbance/42/120",
+  "receiver_epochs": 242,
+  "build_wall_s": 0.9196184000466019,
+  "build_cpu_s": 0.828125,
+  "receiver_epochs_per_s": 263.1526293816398,
+  "globe_prepare_and_serialize": [
+    {
+      "epoch": 0,
+      "seconds": 0.21850309998262674,
+      "bytes": 227974
+    },
+    {
+      "epoch": 36,
+      "seconds": 0.06452169991098344,
+      "bytes": 227957
+    },
+    {
+      "epoch": 72,
+      "seconds": 0.06896019994746894,
+      "bytes": 227984
+    },
+    {
+      "epoch": 120,
+      "seconds": 0.06811200000811368,
+      "bytes": 227983
+    }
+  ],
+  "trace_export_peak_python_allocated_bytes": 3252829
+}

@@ -1,0 +1,25 @@
+{
+  "source": "texbat",
+  "url": "https://rnl-data.ae.utexas.edu/datastore/texbat/cleanStatic.bin",
+  "subset": "cleanStatic",
+  "requested_bytes": 2000000,
+  "byte_range": [
+    0,
+    1999999
+  ],
+  "sample_rate_hz": 25000000.0,
+  "dtype": "int16_iq",
+  "endianness": "little",
+  "iq_order": "IQ",
+  "provenance": "recorded",
+  "label": "clean",
+  "terms": "https://radionavlab.ae.utexas.edu/texbat/",
+  "redistribute": false,
+  "status": "downloaded",
+  "path": "data\\raw\\texbat\\cleanStatic-0-1999999.iq",
+  "sha256": "b0b84c8cd34dbcdd12cce1631e52d857f1b0dbef5837f43f2eef6c4dd322ba8e",
+  "response_content_range": "bytes 0-1999999/48016392192",
+  "format_support": "25MHz XML + interleaved int16 official scott.m; little endian host interpretation; not a PVT decode",
+  "ground_truth": "unavailable",
+  "start_s": 0
+}

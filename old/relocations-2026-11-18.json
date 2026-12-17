@@ -1,0 +1,254 @@
+﻿{
+    "date":  "2026-11-18",
+    "method":  "reversible relocation; no deletion",
+    "relocations":  [
+                        [
+                            "GNSS_Shield_Next_Iteration.md",
+                            "old/plans/GNSS_Shield_Next_Iteration.md"
+                        ],
+                        [
+                            "docs/MISSION_CONTROL_BUILD_PLAN.md",
+                            "old/plans/MISSION_CONTROL_BUILD_PLAN.md"
+                        ],
+                        [
+                            "output/design",
+                            "old/design"
+                        ],
+                        [
+                            "tmp",
+                            "old/tmp"
+                        ]
+                    ],
+    "files":  [
+                  {
+                      "original":  "GNSS_Shield_Next_Iteration.md",
+                      "sha256":  "E1319E53B3969C45701DF4A3BBFB634C770DCC761D345688906666D8AACA30FB",
+                      "bytes":  11196
+                  },
+                  {
+                      "original":  "docs\\MISSION_CONTROL_BUILD_PLAN.md",
+                      "sha256":  "CC8D6D5C51BEDC307B3CD9F30CC032361869A6F4B5A65BEC47E38F3D896D4DC5",
+                      "bytes":  15707
+                  },
+                  {
+                      "original":  "output\\design\\mission-control-layout.html",
+                      "sha256":  "EE3F22F93F60FD1CDF9659BC409D3B2661D27A0DB03F048E5E355E78CFDED455",
+                      "bytes":  15318
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\contact-sheet.png",
+                      "sha256":  "ADF337D1502E12A022577D7BB5408A8E4D47154CBF9786A1978C0F8A8227F907",
+                      "bytes":  2154932
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-01.png",
+                      "sha256":  "D6CC73C0E13ACD63835E76D255EA3E498DCFE01817466B1224AC7087F54CF7C7",
+                      "bytes":  21607
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-02.png",
+                      "sha256":  "40152685B84CADC6A9230FBCAAC6B58F87567FADA42B3C1E281AC0375FCEDA22",
+                      "bytes":  33900
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-03.png",
+                      "sha256":  "4391F69D212BB1827081F814FE56CE2FC43AAFFBDBD8EE6AD0AB01AE43A02D6B",
+                      "bytes":  31913
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-04.png",
+                      "sha256":  "454A8A4CC0E4B31CC8A619B76B054FF0F0AA73DD7809843D627B8316565505B1",
+                      "bytes":  47379
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-05.png",
+                      "sha256":  "99A0FBBD8E9785FADE225E784F5CD65494462EF89227FECC1A7CF5030643D66D",
+                      "bytes":  46776
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-06.png",
+                      "sha256":  "873F1A99DCBDE3BFC602ACF05E5009FED4C8F917B26BD09F3B7B7A87BB346DF4",
+                      "bytes":  54517
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-07.png",
+                      "sha256":  "33C6E877126D02FD22C5343AEC672D368C8AD420BA9436BA2AE7DBD619F86BAF",
+                      "bytes":  50363
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-08.png",
+                      "sha256":  "094B0A9B0E9E53A76F4D737322B232B5B8CBEA4F5FE62A6C469690C77F0C904E",
+                      "bytes":  52186
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-09.png",
+                      "sha256":  "9B9041825160F6BE9C4A24C33A3CE32B13D65598F223DDD925B6C3DB6D7C0615",
+                      "bytes":  46551
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-10.png",
+                      "sha256":  "1FA358C27C2AC760CDCDD0636EFC66EBB813ABC4325560963BE659E57A8231A2",
+                      "bytes":  50730
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-11.png",
+                      "sha256":  "6A848B7D97F527B534A103EE09F99952B8C6E23DDEE4ACB099E6CE2D4E541A5E",
+                      "bytes":  46559
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-12.png",
+                      "sha256":  "3F41C7231258876ECA07532D2C35FA39E0485936830A97CF3B9E2D38A20F4F6E",
+                      "bytes":  43334
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-13.png",
+                      "sha256":  "B1CE31C03F117AAC88D8E4AB57109A988824245348028C2A44BDB54AD12D72D1",
+                      "bytes":  54773
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-14.png",
+                      "sha256":  "3D3697880083CEECB1F97F757EAA7F33180FD6178BC5F1BC0D1BC1269B5BA183",
+                      "bytes":  48345
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-15.png",
+                      "sha256":  "B1E98408606FCAC0C30756AFFE0AF99A7611C4288A6A09AED3F66535D6563AD8",
+                      "bytes":  52584
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-16.png",
+                      "sha256":  "D430B201109E6BB8F82C492C7BDB36B755C78B4F008FBD292B19E486A0F5C2E4",
+                      "bytes":  59464
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-17.png",
+                      "sha256":  "180FE5E6392CDE6DC6FEC53162C9B11528DF9C8A3ED32D537F6684EEDB70D184",
+                      "bytes":  49214
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-18.png",
+                      "sha256":  "4E8864ECC19501210FD8EC4AEC7E2E2EBADC016CDF8D224B1FDBCE80687DECF4",
+                      "bytes":  47556
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-19.png",
+                      "sha256":  "35FF6A27CBD781EE9F080EA27B8A4B7EC6BB7E794805A15878DFD45A6EC3B640",
+                      "bytes":  42527
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-20.png",
+                      "sha256":  "19315E5400026112F23DDF09E871F297FD2D89056ADB83DC8F73ED00763C7BD8",
+                      "bytes":  58958
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\cyber-21.png",
+                      "sha256":  "93659E6AEB7453542B8E6C7919A7F49056FA042F8273B7E225DEDCA3106D037B",
+                      "bytes":  23045
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-01.png",
+                      "sha256":  "50A0D571A39AA9B1395BEF76D080948158BE7798CD2C1D0CA084982FD77E4B7F",
+                      "bytes":  22688
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-02.png",
+                      "sha256":  "937691B3385E302B6FA1C638A0EB907D8BB45A7DD91A9F8A0368A0A88B662207",
+                      "bytes":  34308
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-03.png",
+                      "sha256":  "02DA75B1675BAC16971562739B618C10FA8115E7B5895B02E644E30D2CAD452C",
+                      "bytes":  31095
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-04.png",
+                      "sha256":  "62001EC513A7A39117A3D54F9D12C141F450D6B2ECEF5B6AF2CB4664DCF1B5A5",
+                      "bytes":  47817
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-05.png",
+                      "sha256":  "81194C69BA810E79858B02EE0A030159073CBBB56430FCDEF5F692AFA9813586",
+                      "bytes":  47201
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-06.png",
+                      "sha256":  "28191DE98C977154990E36302CEFF23ED3F917C1F747467C04B69C52A04F1752",
+                      "bytes":  54913
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-07.png",
+                      "sha256":  "BFB8FEBEEA2E24F380FD4EDFAF6815414191FB39EE94BCB34D291873E25DFF50",
+                      "bytes":  50753
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-08.png",
+                      "sha256":  "FE3A60115C624F90AA70C4326CB86994E1169E1CE6C48835C2BE96EE88451C91",
+                      "bytes":  52598
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-09.png",
+                      "sha256":  "DB0564F74D7B4A1DCDE44EC6573F9A37040F068FE8EB6073628507EB8D533244",
+                      "bytes":  46973
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-10.png",
+                      "sha256":  "45542989A90BB8CB21B2389505032C3B37631E4B6D985F90CFED68E8BE91EDF0",
+                      "bytes":  51089
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-11.png",
+                      "sha256":  "48CD22F2582BA59681059B0743F0F8C3ABD105DE2F804C32710AE9E2B00AEDDC",
+                      "bytes":  46946
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-12.png",
+                      "sha256":  "FF64B426508C7F80E9698AA7CD292BC722EC8BB9134836E6EFE154AA9904CB7E",
+                      "bytes":  43725
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-13.png",
+                      "sha256":  "4B4AA6E2FC3DEED816EA0BEF920A2415E56B5C15DDCD62B7ED1E00583BD20BB5",
+                      "bytes":  55179
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-14.png",
+                      "sha256":  "E5ECB121EE19C0E3DDAF09DF9497FD65A104F9FE3F1D181A66008F6DECF17C3F",
+                      "bytes":  48759
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-15.png",
+                      "sha256":  "23CD38A114A9F270A078A9A53C1AF5A514133A42A75A8130C3B8A04EA1FFA532",
+                      "bytes":  52992
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-16.png",
+                      "sha256":  "436F4D92908703E235362123705D7CD297E72803D48CCB10E27C0B351666A774",
+                      "bytes":  59851
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-17.png",
+                      "sha256":  "B3EDE26EDD6B8A6ECAAD45C519191866FC80D13CF2352303AB7040CD8B2D922F",
+                      "bytes":  49641
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-18.png",
+                      "sha256":  "264F221F3D9D6ECACCD52DBF3D8B8BE7A5B794772FD4A1EEEA6AC1386FE18E87",
+                      "bytes":  48036
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-19.png",
+                      "sha256":  "55A79C7788FF233FCA527A9D1E8FFA6481B580F75DB0EBF84EF8293FABF915E7",
+                      "bytes":  42947
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-20.png",
+                      "sha256":  "FBDD99DF6417B088AABE9428C201BE4B65CE5E5B6F0BE89A491008844D6E7298",
+                      "bytes":  59360
+                  },
+                  {
+                      "original":  "tmp\\pdfs\\space-21.png",
+                      "sha256":  "40C3676DE62132D7005057438135BD20497130536D132C0C4AAFE6F29DF59C2C",
+                      "bytes":  22773
+                  }
+              ]
+}

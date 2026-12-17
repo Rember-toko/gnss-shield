@@ -1,0 +1,252 @@
+{
+  "provenance": "recorded",
+  "session": "UrbanNav-HK-Medium-Urban-1",
+  "config": {
+    "version": 1,
+    "orientation": "body_to_enu_xyzw",
+    "prefix_seconds": 120,
+    "gnss_sigma_horizontal_m": 3.0,
+    "gnss_sigma_vertical_m": 5.0,
+    "acceleration_noise_density": 0.25,
+    "body_bias_random_walk": 0.002,
+    "initial_velocity_sigma_m_s": 5.0,
+    "initial_bias_sigma_m_s2": 0.1,
+    "antenna_in_body_m": [
+      0.0,
+      0.86,
+      -0.31
+    ],
+    "span_in_body_m": [
+      0.0,
+      0.0,
+      0.14
+    ],
+    "max_imu_gap_s": 0.02,
+    "reference_alignment_tolerance_s": 0.05,
+    "max_unassisted_coast_s": 30,
+    "max_horizontal_sigma_m": 50
+  },
+  "config_sha256": "07536a9d44246576d1b16e41a302cbd2bc572d73b19dd85439f39589612f9004",
+  "receivers": {
+    "ublox.m8t.GC": {
+      "frame_check": {
+        "declared_convention": "body-to-ENU xyzw; body +Y is vehicle forward",
+        "supporting_motion_windows": 27,
+        "prefix_median_forward_course_disagreement_deg": 4.546723743353479,
+        "prefix_median_rotated_force_up_m_s2": 9.793129142311699,
+        "gravity_model_m_s2": 9.787767426586143,
+        "consistent": true,
+        "yaw_or_clock_fitted_to_reference": false,
+        "limitation": "capture configuration not archived; default ENU is supported by documentation and prefix consistency, not independently certified"
+      },
+      "metrics": {
+        "naive_hold": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 142.67070433912724,
+            "p95_m": 339.25015006061545,
+            "maximum_m": 470.1759963933954
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 153.05831891611763,
+            "p95_m": 366.130525481012,
+            "maximum_m": 470.1759963933954
+          }
+        },
+        "unprotected": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 144.93460254572284,
+            "p95_m": 339.18044440550625,
+            "maximum_m": 484.5649096277005,
+            "nominal_95pct_horizontal_coverage": 0.07633587786259542
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 155.39288944213024,
+            "p95_m": 368.0197859051627,
+            "maximum_m": 484.5649096277005,
+            "nominal_95pct_horizontal_coverage": 0.08408408408408409
+          }
+        },
+        "shield": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 7900.723741485857,
+            "p95_m": 12655.553060170489,
+            "maximum_m": 12693.505115652633,
+            "nominal_95pct_horizontal_coverage": 0.001272264631043257
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 8577.453077934426,
+            "p95_m": 12657.492285216695,
+            "maximum_m": 12693.505115652633,
+            "nominal_95pct_horizontal_coverage": 0.0
+          }
+        }
+      },
+      "gnss_available_epochs": 737,
+      "output_epochs": 786,
+      "shield_state_counts": {
+        "DEGRADED": 744,
+        "CLEAN": 33,
+        "REJECT": 9
+      },
+      "available_fix_rejection_fraction": 0.9552238805970149,
+      "shield_position_usable_fraction": 0.07633587786259542,
+      "failure_reporting": "full-timeline errors include unusable/coasting predictions; no failure is hidden by validity masking",
+      "spoofing_recall": "not identifiable: no attack labels",
+      "output_path": "artifacts\\recorded\\urbannav-medium\\ublox.m8t.GC-fusion.parquet"
+    },
+    "ublox.f9p.splitter": {
+      "frame_check": {
+        "declared_convention": "body-to-ENU xyzw; body +Y is vehicle forward",
+        "supporting_motion_windows": 51,
+        "prefix_median_forward_course_disagreement_deg": 3.3818651002087385,
+        "prefix_median_rotated_force_up_m_s2": 9.793129142311699,
+        "gravity_model_m_s2": 9.787748024172464,
+        "consistent": true,
+        "yaw_or_clock_fitted_to_reference": false,
+        "limitation": "capture configuration not archived; default ENU is supported by documentation and prefix consistency, not independently certified"
+      },
+      "metrics": {
+        "naive_hold": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 4.288408344928177,
+            "p95_m": 6.852082624333805,
+            "maximum_m": 15.624724624909359
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 4.011370944528878,
+            "p95_m": 6.829969565928827,
+            "maximum_m": 9.660046796292255
+          }
+        },
+        "unprotected": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 4.258591139048531,
+            "p95_m": 7.156295974319963,
+            "maximum_m": 8.511861984216212,
+            "nominal_95pct_horizontal_coverage": 0.5776081424936387
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 3.9621819224258625,
+            "p95_m": 6.823672719513748,
+            "maximum_m": 8.511861984216212,
+            "nominal_95pct_horizontal_coverage": 0.6726726726726727
+          }
+        },
+        "shield": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 4.694499717740935,
+            "p95_m": 7.642663902650975,
+            "maximum_m": 18.037544898492538,
+            "nominal_95pct_horizontal_coverage": 0.6094147582697201
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 4.475118978891466,
+            "p95_m": 7.601151547109957,
+            "maximum_m": 18.037544898492538,
+            "nominal_95pct_horizontal_coverage": 0.6921921921921922
+          }
+        }
+      },
+      "gnss_available_epochs": 776,
+      "output_epochs": 786,
+      "shield_state_counts": {
+        "CLEAN": 734,
+        "RECOVERING": 42,
+        "UNKNOWN": 10
+      },
+      "available_fix_rejection_fraction": 0.045103092783505154,
+      "shield_position_usable_fraction": 1.0,
+      "failure_reporting": "full-timeline errors include unusable/coasting predictions; no failure is hidden by validity masking",
+      "spoofing_recall": "not identifiable: no attack labels",
+      "output_path": "artifacts\\recorded\\urbannav-medium\\ublox.f9p.splitter-fusion.parquet"
+    },
+    "ublox.f9p": {
+      "frame_check": {
+        "declared_convention": "body-to-ENU xyzw; body +Y is vehicle forward",
+        "supporting_motion_windows": 59,
+        "prefix_median_forward_course_disagreement_deg": 2.9558380336354326,
+        "prefix_median_rotated_force_up_m_s2": 9.793129142311699,
+        "gravity_model_m_s2": 9.787742159082969,
+        "consistent": true,
+        "yaw_or_clock_fitted_to_reference": false,
+        "limitation": "capture configuration not archived; default ENU is supported by documentation and prefix consistency, not independently certified"
+      },
+      "metrics": {
+        "naive_hold": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 112.37398531659329,
+            "p95_m": 348.6647916589214,
+            "maximum_m": 546.88501127913
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 122.06520939312759,
+            "p95_m": 348.666875083007,
+            "maximum_m": 546.88501127913
+          }
+        },
+        "unprotected": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 117.68806034106993,
+            "p95_m": 325.94979916231193,
+            "maximum_m": 625.2856388272573,
+            "nominal_95pct_horizontal_coverage": 0.8753180661577609
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 127.83754549474898,
+            "p95_m": 367.99213204704125,
+            "maximum_m": 625.2856388272573,
+            "nominal_95pct_horizontal_coverage": 0.9354354354354354
+          }
+        },
+        "shield": {
+          "full": {
+            "epochs": 786,
+            "horizontal_rmse_m": 396.02833591452895,
+            "p95_m": 1110.097288571653,
+            "maximum_m": 1497.3415886066261,
+            "nominal_95pct_horizontal_coverage": 0.8765903307888041
+          },
+          "test_after_prefix": {
+            "epochs": 666,
+            "horizontal_rmse_m": 430.2255203141377,
+            "p95_m": 1165.6427646569268,
+            "maximum_m": 1497.3415886066261,
+            "nominal_95pct_horizontal_coverage": 0.9369369369369369
+          }
+        }
+      },
+      "gnss_available_epochs": 656,
+      "output_epochs": 786,
+      "shield_state_counts": {
+        "CLEAN": 557,
+        "DEGRADED": 225,
+        "UNKNOWN": 4
+      },
+      "available_fix_rejection_fraction": 0.15091463414634146,
+      "shield_position_usable_fraction": 0.7468193384223919,
+      "failure_reporting": "full-timeline errors include unusable/coasting predictions; no failure is hidden by validity masking",
+      "spoofing_recall": "not identifiable: no attack labels",
+      "output_path": "artifacts\\recorded\\urbannav-medium\\ublox.f9p-fusion.parquet"
+    }
+  },
+  "model": "9-state AHRS-aided position/velocity/body-acceleration-bias filter; consumes all IMU samples via preintegration",
+  "ml": "unavailable: real fix-level data has no compatible residual/signal ML schema; no fabricated features",
+  "evidence_scope": "one nominal urban session, no confirmed attack labels; temporal suffix is not an independent drive",
+  "covariance": "assumed GNSS sigma and process noise; empirical coverage reported, not certified integrity bounds"
+}

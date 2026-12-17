@@ -1,0 +1,5 @@
+master_seed: 24017
+runs: 100
+duration_s: 120
+output_dir: data/synthetic
+max_disk_gb: 0.1
